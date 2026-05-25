@@ -38,6 +38,7 @@ def completar_tarea(id_tarea):
 
 if __name__ == "__main__":
     print(f"Proyecto: {PROYECTO} v{VERSION}")
+    print("sistema iniciado")
 
     agregar_tarea("Configurar entorno de desarrollo")
     agregar_tarea("Crear repositorio en GitHub")
